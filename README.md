@@ -23,7 +23,7 @@ Terraform atom module that creates an **AWS Lambda alias** — a named, stable p
 
 ```hcl
 module "lambda_alias" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-alias-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-lambda-alias-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
